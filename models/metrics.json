@@ -1,0 +1,19 @@
+{
+  "labels": [
+    "Enojo",
+    "Disgusto",
+    "Miedo",
+    "Alegría",
+    "Tristeza",
+    "Sorpresa",
+    "Neutral"
+  ],
+  "backbone": "MobileNetV2 pretrained on ImageNet",
+  "head_best_validation_accuracy": 0.5285595059,
+  "finetune_30_layers_validation_accuracy": 0.5444413424,
+  "finetune_50_layers_validation_accuracy": 0.5500139594,
+  "validation_accuracy_flip_tta": 0.5639,
+  "test_accuracy_flip_tta": 0.5717,
+  "test_macro_f1_flip_tta": 0.552,
+  "test_time_augmentation": "average original and horizontal-flipped predictions"
+}
